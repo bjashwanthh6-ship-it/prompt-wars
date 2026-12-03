@@ -1,0 +1,6 @@
+{
+  "name": "TryPath",
+  "description": "An AI career companion for Indian students who have just finished Class 10. Try real beginner tasks across career matches before choosing your Class 11 stream.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
